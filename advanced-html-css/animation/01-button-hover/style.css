@@ -11,9 +11,17 @@
 button {
   border-radius: 8px;
   border: none;
-  background-color: #2563eb;
+  background-color: #31a939;
   color: white;
   font-size: 18px;
   padding: 16px 24px;
   text-align: center;
+  transition:
+  transform 250ms,
+  background-color 400ms;
+}
+
+button:hover {
+  transform: scale(1.5);
+  /* background-color: blueviolet; */
 }
